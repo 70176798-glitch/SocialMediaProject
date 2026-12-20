@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.review/
+.streamlit/secrets.toml
+SocialMediaProject_backup/

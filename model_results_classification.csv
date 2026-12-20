@@ -1,0 +1,9 @@
+feature_set,model,ROC-AUC,Accuracy,F1
+A: pre-publication,Baseline (majority),0.5,0.75375,0.0
+A: pre-publication,Logistic Regression,0.48196,0.75375,0.0
+A: pre-publication,Random Forest,0.48814,0.75375,0.0
+A: pre-publication,Gradient Boosting,0.46965,0.75,0.0
+B: with exposure (impressions),Baseline (majority),0.5,0.75375,0.0
+B: with exposure (impressions),Logistic Regression,0.97257,0.91292,0.81289
+B: with exposure (impressions),Random Forest,0.9745,0.9175,0.83417
+B: with exposure (impressions),Gradient Boosting,0.97358,0.91583,0.82586

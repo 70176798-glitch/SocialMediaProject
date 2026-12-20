@@ -1,0 +1,9 @@
+feature_set,model,CV R2 (log),Test R2 (log),Test MAE (rate),Test RMSE (rate)
+A: pre-publication,Baseline (mean),-0.00078,-5e-05,0.26448,1.12818
+A: pre-publication,Ridge regression,-0.01398,-0.00622,0.26654,1.12768
+A: pre-publication,Random Forest,-0.00559,-0.00771,0.26663,1.1289
+A: pre-publication,Gradient Boosting,-0.02341,-0.01724,0.26746,1.12961
+B: with exposure (impressions),Baseline (mean),-0.00078,-5e-05,0.26448,1.12818
+B: with exposure (impressions),Ridge regression,0.70154,0.6983,0.18681,0.88879
+B: with exposure (impressions),Random Forest,0.84914,0.86096,0.1213,0.77287
+B: with exposure (impressions),Gradient Boosting,0.90493,0.91735,0.09598,0.49012
